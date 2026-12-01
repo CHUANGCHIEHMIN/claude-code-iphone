@@ -1,7 +1,12 @@
 name: daily-report
 on:
   schedule:
-    - cron: "0 12 * * *"   # 每天 20:00（台北時間）；GitHub 排程常延遲 30～60 分鐘，約 21:00 前出報告；休市日已有報告會自動略過
+    # GitHub 排程不保證準時（2026-11 中起常延遲 5～12 小時，偶爾整次漏跑），所以排多個時段互相備援：
+    # 先跑出報告的那次寫入，其餘遇到「該交易日報告已存在」會在一分鐘內略過。避開整點以減少排隊延遲。
+    - cron: "23 12 * * 1-5"   # 週一～五 20:23（台北）
+    - cron: "53 13 * * 1-5"   # 週一～五 21:53（台北）
+    - cron: "37 15 * * 1-5"   # 週一～五 23:37（台北）
+    - cron: "17 0 * * 2-6"    # 週二～六 08:17（台北）隔天早上補跑；當天法人資料未公布時會自動以前一交易日為基準
   workflow_dispatch:
     inputs:
       date:
@@ -28,6 +33,18 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m pytest -q tests
+      - name: Catch up previous trading day
+        # 排程若延遲到隔天法人資料公布後才跑，主步驟會直接產出新的一天；先補前一交易日，避免某天被整個跳過
+        if: github.event_name == 'schedule'
+        continue-on-error: true   # 補跑失敗不影響當天報告
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SCREENER_MODEL: ${{ vars.SCREENER_MODEL }}
+          SCREENER_MAX_RESEARCH: ${{ vars.SCREENER_MAX_RESEARCH }}
+        run: |
+          [ -z "$SCREENER_MODEL" ] && unset SCREENER_MODEL
+          [ -z "$SCREENER_MAX_RESEARCH" ] && unset SCREENER_MAX_RESEARCH
+          python -m screener --skip-existing --date "$(TZ=Asia/Taipei date -d yesterday +%F)"
       - name: Generate report
         id: gen
         env:
