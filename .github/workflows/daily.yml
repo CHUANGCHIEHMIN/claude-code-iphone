@@ -1,5 +1,7 @@
 name: daily-report
 on:
+  # 主要觸發：外部排程服務（cron-job.org）每個交易日 21:00（台北）呼叫 workflow_dispatch 並帶 auto=true，
+  # 手動觸發不會被 GitHub 排隊延遲。下面的 schedule 保留當備援；先跑出報告的那次寫入，其餘自動略過。
   schedule:
     # GitHub 排程不保證準時（2026-11 中起常延遲 5～12 小時，偶爾整次漏跑），所以排多個時段互相備援：
     # 先跑出報告的那次寫入，其餘遇到「該交易日報告已存在」會在一分鐘內略過。避開整點以減少排隊延遲。
@@ -14,6 +16,10 @@ on:
         required: false
       no_llm:
         description: "不呼叫 Claude API（只跑官方數據）"
+        type: boolean
+        default: false
+      auto:
+        description: "排程模式（外部排程用）：該交易日已有報告就略過，並先補前一交易日"
         type: boolean
         default: false
 permissions:
@@ -35,7 +41,7 @@ jobs:
       - run: python -m pytest -q tests
       - name: Catch up previous trading day
         # 排程若延遲到隔天法人資料公布後才跑，主步驟會直接產出新的一天；先補前一交易日，避免某天被整個跳過
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.auto
         continue-on-error: true   # 補跑失敗不影響當天報告
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -54,11 +60,12 @@ jobs:
           DATE_INPUT: ${{ inputs.date }}
           NO_LLM: ${{ inputs.no_llm }}
           EVENT: ${{ github.event_name }}
+          AUTO: ${{ inputs.auto }}
         run: |
           args=()
           [ -n "$DATE_INPUT" ] && args+=(--date "$DATE_INPUT")
           [ "$NO_LLM" = "true" ] && args+=(--no-llm)
-          [ "$EVENT" = "schedule" ] && args+=(--skip-existing)
+          { [ "$EVENT" = "schedule" ] || [ "$AUTO" = "true" ]; } && args+=(--skip-existing)
           [ -z "$SCREENER_MODEL" ] && unset SCREENER_MODEL
           [ -z "$SCREENER_MAX_RESEARCH" ] && unset SCREENER_MAX_RESEARCH
           python -m screener "${args[@]}"
