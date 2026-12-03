@@ -1,0 +1,42 @@
+[
+ {
+  "broker": "BofA",
+  "rating": "買進",
+  "target_price": null,
+  "date": "2026-12-02",
+  "source": "CMoney投資網誌",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTU92WTU5OC1MOWpTUDZYLXBjZ3hnOGVqTXVIY0R2Y1BSYi13aUNVcTRLcThRZHEzYUpEa25FZHByd1RsSWVYcWpZMUdDaXlkSXEzQU9mRUxoaFRsRlJpSlVkYlRLLVhVSko4c1I4R29HMUszUXd0S2FSUG5qczZlZHhJTHlrakNVVEprZzFNVlE?oc=5",
+  "title": "【即時新聞】台積電強攻CPO市場展現3大優勢，美銀看好長線動能維持買進評等",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "Morgan Stanley",
+  "rating": "喊進",
+  "target_price": null,
+  "date": "2026-12-01",
+  "source": "UDN",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90S0pJazdyOXdCUnF0RVI4b1Q4RF9hS3VEMHBDenhVVHFzNGZLWEpiQzVKZDg1WkZEcEp6Rl9IalJqcmJDb1Y4Nmg2Z3hMRDlX?oc=5",
+  "title": "大摩喊進台積電、博通 AI股下一關：2028年誰來買單？",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "Goldman Sachs",
+  "rating": null,
+  "target_price": 3300.0,
+  "date": "2026-10-07",
+  "source": "商傳媒",
+  "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOLVh4WTNXdXlFRmQ2cUdFd1Z5a1VxWEpoWVBoZzdoekcyMlV3ZXdaN29XSDJmMkJXLXlFSzBteGpreGhvXzluRmFJb0dzMWdDQ3ZFZ2xrNEdBanVna2RULUhXcU82cXFLUEpyeEZReU5rQWRWX3dfcWwtNzlDTUNCeXRfQ2ZjNUxfMWI0UDJ6ZElPUjJrdW1FMU1FeTVRYzdEVjAyYU9sVjlRcVZjOXp1T0FUa0ZBbEwwa2ItYUJhWnBQUFBDTnczMXFpVHhwNTRWdURSYjRrd2h0NlFJakFodFNLMEhsdjl3cmttWTFjYVhheE1BN2N5U2dNMUQ4TFhLODNfZjkwZkNGNENvZkhoQ2VjRWFXQlVNdWUwcXhpVGJvQTJGRE02UDdiWlRSQ3IzU1pHUFNZeExodUZXMXhzWDdhUm96bk5fVDdRSUt0eXlkMEVpZExqQ3FsdmVNOVNfektPWE9Ja21JYjNvakJ2SS16d0xGYzBmeXJOQnhuUE9UdURv?oc=5",
+  "title": "高盛調升台積電目標價至 3300 元 凸顯全球半導體龍頭價值",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "J.P. Morgan",
+  "rating": null,
+  "target_price": 3300.0,
+  "date": "2026-10-02",
+  "source": "數位時代",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0JSdlFnTmdlenVvT2E0YXdCNWNGMnRKelVpbXE2MG1SYjZiT1QzbkFRRy0zdTR3blBQZHN3QmtaSTJadUwybXBuQ0VJeWJtdlFWN00xLVJJYTlTb1JYaVBCMzJWeFdZTkU0bWFBbFY1SXBOSDUwcVJ4R00zTnllSnBvYWVRVW1iaDJNeQ?oc=5",
+  "title": "台積電法說看什麼？摩根大通喊目標價3300元、產能吃緊到2028年，5大議題一次看",
+  "via": "新聞標題"
+ }
+]

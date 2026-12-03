@@ -1,6 +1,12 @@
 {
- "latest": "2026-12-02",
+ "latest": "2026-12-03",
  "reports": [
+  {
+   "date": "2026-12-03",
+   "count": 20,
+   "generated_at": "2026-12-03T23:13:14+08:00",
+   "research": false
+  },
   {
    "date": "2026-12-02",
    "count": 20,
