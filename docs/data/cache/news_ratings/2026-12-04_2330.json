@@ -1,0 +1,42 @@
+[
+ {
+  "broker": "BofA",
+  "rating": "買進",
+  "target_price": null,
+  "date": "2026-12-02",
+  "source": "CMoney投資網誌",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTU92WTU5OC1MOWpTUDZYLXBjZ3hnOGVqTXVIY0R2Y1BSYi13aUNVcTRLcThRZHEzYUpEa25FZHByd1RsSWVYcWpZMUdDaXlkSXEzQU9mRUxoaFRsRlJpSlVkYlRLLVhVSko4c1I4R29HMUszUXd0S2FSUG5qczZlZHhJTHlrakNVVEprZzFNVlE?oc=5",
+  "title": "【即時新聞】台積電強攻CPO市場展現3大優勢，美銀看好長線動能維持買進評等",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "Morgan Stanley",
+  "rating": "喊進",
+  "target_price": null,
+  "date": "2026-12-01",
+  "source": "經濟日報",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jYXVsQXdNdWpiRG1MNXotQWtmd1dqOWZZblFfNERJYkpOU2RmRUIwS3pJUHdwaks2VTZZOG9jdU0yQ0tTaGN2amgyeXpsWUNRSHg2RVJ1QjM3dm1P0gFiQVVfeXFMTnBQZWJ6NGw2SXNhVzhWa19IaWxUbXJXbjBvc0lJb0dTdGdRUWc3NGNDVEJENlpYQ3NfQ29pQU04VGh2N1FUSWhpZjlaT2Zlam1vaXRWMkVCTDREU21OQlc4b1E?oc=5",
+  "title": "大摩喊進台積電、博通 AI股下一關：2028年誰來買單？",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "J.P. Morgan",
+  "rating": "增持",
+  "target_price": 3300.0,
+  "date": "2026-11-10",
+  "source": "TradingView",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96RUNOdzFfaVZGbVdJendDUzhVWVpybGNIR0pjdlM2VmU3dTJTRzdZZ3Bwc3Z6Z2JFVGtJY3I5Y29mVlN3b3FBMTVDMExZZWtnTkNhMTVMYlVXTzZ5Zjhlamw0WUlGWF9LOFE?oc=5",
+  "title": "摩根大通：台積電10月營收強勁，維持增持評級，目標價新台幣3300元",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "Goldman Sachs",
+  "rating": null,
+  "target_price": 3300.0,
+  "date": "2026-10-08",
+  "source": "獨家報導",
+  "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQVnhiZmJzMlR6d3dwZnBpdm1KaXNwVG9kSzllbUlNQjdGZUtXT3NnNGNONTZqZWs5bkxJcng4YkdsTmZqclFOYjVmRHlaTGlyOGd0TWdnMUpCZFlGbTNXdHpwVEl3RDZyUlRjZGdaUW42SFpwejlkcVU5Ni1tWWFFckZPU2ZDVE9vYlFGeGpDNHRnd21OdGRXNHh0YTRKbjVPbjUzb1NKQXRHWXp2aklyUll2VUFLMS0yOTd0Q3hKX3NFX196bkFwMU9rcFRjajljbGJjYm05X3JiSWhuY2E2Z25RaVQ0VGJ1UVBJWTBkeDlMS2lObFlJdExTSDR2QlIzSnl0TGhvOXRtVDRBSkdXZzEtQ3hESF9RWEZ5OTNkZkV2ZzJtOTVteEpNNGExYWRoOGNYeXVZaTVoNjItZURBMHF5M29UY3BIeDFDbkgzZDkxR0JBR1pZ?oc=5",
+  "title": "高盛調升台積電目標價至 3300 元 凸顯全球半導體龍頭價值",
+  "via": "新聞標題"
+ }
+]

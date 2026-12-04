@@ -1,0 +1,22 @@
+[
+ {
+  "broker": "Morgan Stanley",
+  "rating": "優於大盤",
+  "target_price": 310.0,
+  "date": "2026-12-02",
+  "source": "CMoney投資網誌",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWG13NHhLTEZhWXA5b2xhSnFwNmxBMngxdjVwZDRiRHJUWEd4eGd5YUhoc0IwUElkVkRUN0UxbnhaXzVraHZ3WFE2WmpuZFhWRFhaZEVBdTFDRjFtbFNnUXVEb2NkOXJGRmJ1ZVRiR2FleTZxZ1EwMk5EcTNya2gwUHpOMTdialdmY21nTXRPcVE?oc=5",
+  "title": "【即時新聞】鴻海有望成SpaceX獨家組裝夥伴，大摩看好給優於大盤評等與310元目標價！",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "Goldman Sachs",
+  "rating": null,
+  "target_price": 400.0,
+  "date": "2026-10-02",
+  "source": "FTNN新聞",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PWjlEWUk1OGRoVVBnYmhGdURRU0Yxdl9RR19HNTNrQVlJcU9YVC0xUkRZV3BDaUpINW9QYldzVUI1VW8xcTk4WGYyYw?oc=5",
+  "title": "高盛列「首選」喊400元目標價！鴻海254元還能漲近6成？ AI伺服器一路旺到年底",
+  "via": "新聞標題"
+ }
+]
