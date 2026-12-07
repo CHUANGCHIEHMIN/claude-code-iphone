@@ -1,0 +1,22 @@
+[
+ {
+  "broker": "Morgan Stanley",
+  "rating": "優於大盤",
+  "target_price": null,
+  "date": "2026-11-23",
+  "source": "經濟日報",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsTENxaUhOZkhmVFZlZmozVXg1MG10OXRHeDlXNlVrV3dIcWJHU0Y4Qkt0TnB3NGRMV0xxR19SZ1FBbXNZQWx3WlZUem9wR0c1RVZ4MGpEOGlZQdIBX0FVX3lxTFBSSEx6WTFPVGphRzl5b0R0LVRHRVZGTHNMRTVjSXduZG1taGZyWThYbGY2bEM0UGRRTm5qWDlvVFVIQUlaek1nbWhELVJtUVFlS0tWZ0ExR2JnOURMQjdB?oc=5",
+  "title": "聯發科擁利基 大摩按讚 維持「優於大盤」評等",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "BofA",
+  "rating": null,
+  "target_price": 6200.0,
+  "date": "2026-10-16",
+  "source": "TechNews 科技新報",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORjJOc2tQdk1sbTdRZlp4a2Z4RzZKMWN2aDRSTG44a1lpLUdzdThLdzY4VTZvdkxpdF9GME13WGt4YVU1WmpRZDFiZFpjR2RaUm5aTDZqUmpKM0pzVWhZdE9aenpiX09MUS10Qm51WjhjSzFrYkxpQ012VG1oQVVmamlXVkRRbGJ1UVVEeWRmN2Q2Nlp3VFBJaVg0ZEVHaWxUc0lVcXZXcmthR3Voc0FZY1JWd3lvVlA3UlZ4LXg1TFVmaGlyTkE?oc=5",
+  "title": "ASIC 合作擴大及高階手機市占提升，美銀給聯發科目標價 6,200 元",
+  "via": "新聞標題"
+ }
+]

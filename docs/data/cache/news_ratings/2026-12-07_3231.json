@@ -1,0 +1,22 @@
+[
+ {
+  "broker": "Morgan Stanley",
+  "rating": null,
+  "target_price": 275.0,
+  "date": "2026-12-03",
+  "source": "LINE TODAY",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4ZHY2YXNlTUkySW1HT1RZMG1VMWY3ZjlsTWxHU01mVlRTM0VtY2dFd2ZOXzN1bkhYcW85VkNBMzZTOVBFa1kyUzlhLU0wM0FYTG8zTWdxUHVNR2ppbGxuWDhXQ04?oc=5",
+  "title": "討論牆 | AI 伺服器需求旺到明年，大摩升緯創目標價至 275 元",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "BofA",
+  "rating": null,
+  "target_price": 265.0,
+  "date": "2026-09-10",
+  "source": "TechNews 科技新報",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OOTB0c2dSc2lGSkNsNkFjQTVJdEdrT3hNNmVINHVSYnZVd3hsdFV5eFI2Z0hUczl0SkV6S1RRUEgxalBEX2hnbGd2bTd4RnhoMVhrTTN4Y2NlMUlvbFlCUjFTZVE4SHpVUlRV?oc=5",
+  "title": "緯創 AI 伺服器出貨翻倍，美銀喊目標價 265 元",
+  "via": "新聞標題"
+ }
+]
