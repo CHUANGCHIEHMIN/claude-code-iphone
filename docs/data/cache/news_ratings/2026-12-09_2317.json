@@ -1,0 +1,22 @@
+[
+ {
+  "broker": "Goldman Sachs",
+  "rating": "買入",
+  "target_price": null,
+  "date": "2026-12-09",
+  "source": "鉅亨網",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUQXdZblM2RGFpQkFTMW5aeU1RbGNaSDJ1WUpwWlFPLUYzVEM1Z0o2MkVLR0hBei1VUjZMbmNmYV9TZVN2WHEtanNTVHlCNEk?oc=5",
+  "title": "中國智慧機10月出貨大增41% 高盛看好7檔供應鏈、鴻海列強力買入",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "Morgan Stanley",
+  "rating": "優於大盤",
+  "target_price": 310.0,
+  "date": "2026-12-02",
+  "source": "CMoney投資網誌",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWG13NHhLTEZhWXA5b2xhSnFwNmxBMngxdjVwZDRiRHJUWEd4eGd5YUhoc0IwUElkVkRUN0UxbnhaXzVraHZ3WFE2WmpuZFhWRFhaZEVBdTFDRjFtbFNnUXVEb2NkOXJGRmJ1ZVRiR2FleTZxZ1EwMk5EcTNya2gwUHpOMTdialdmY21nTXRPcVE?oc=5",
+  "title": "【即時新聞】鴻海有望成SpaceX獨家組裝夥伴，大摩看好給優於大盤評等與310元目標價！",
+  "via": "新聞標題"
+ }
+]
