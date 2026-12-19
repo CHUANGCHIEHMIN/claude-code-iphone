@@ -19,11 +19,13 @@
     "attention_is_overheat": true
   },
   "exit": {
-    "_說明": "初始停損＝進場價−atr_mult×ATR(atr_n)，最多 max_stop_pct；收盤曾獲利 breakeven_after 後停損上移到成本（保本）；外資＋投信連 inst_sell_days 日賣超出場；持有 time_stop_days 日仍未獲利 time_stop_min_gain 出場。trail_after 不是 null 時，另加「獲利達 trail_after 後收盤跌破 trail_ma 日均線出場」（3 年回測中會太早賣掉強勢股，預設關閉）。",
+    "_說明": "初始停損＝進場價−atr_mult×ATR(atr_n)，最多 max_stop_pct；收盤曾獲利 breakeven_after 後停損上移到成本（保本）；收盤曾獲利 lock_after 後停損再上移到成本＋lock_gain（鎖利，大賺的部位不整筆回吐；lock_after 設為 null 即關閉。2020～2026 七年回測 +600% vs 不鎖利 +564%，只在少數大贏家觸發，固定停利、移動停利、分批停利都會砍掉大贏家而大幅落後）；外資＋投信連 inst_sell_days 日賣超出場；持有 time_stop_days 日仍未獲利 time_stop_min_gain 出場。trail_after 不是 null 時，另加「獲利達 trail_after 後收盤跌破 trail_ma 日均線出場」（3 年回測中會太早賣掉強勢股，預設關閉）。",
     "atr_n": 14,
     "atr_mult": 2.0,
     "max_stop_pct": 0.08,
     "breakeven_after": 0.10,
+    "lock_after": 0.50,
+    "lock_gain": 0.20,
     "trail_after": null,
     "trail_ma": 10,
     "inst_sell_days": 5,
