@@ -2,7 +2,8 @@
 
 Timeline for one trading day:
   on_open(day, bars)      execute yesterday's orders at today's open (exits first, then entries)
-  on_close(day, bars, f)  intraday stop-loss (raised to cost once a close is breakeven_after above it),
+  on_close(day, bars, f)  intraday stop-loss (raised to cost once a close is breakeven_after above it,
+                          and to entry×(1+lock_gain) once a close is lock_after above it),
                           then close-based exit signals → tomorrow's exit orders; mark equity
   plan(day, candidates)   today's entry signals → tomorrow's entry orders (position limits, industry cap)
 
@@ -13,7 +14,7 @@ from __future__ import annotations
 import math
 
 ALL_EXITS = ("stop", "trail", "inst", "time")
-REASON = {"stop": "停損", "breakeven": "保本停損", "trail": "移動停利（跌破均線）", "inst": "法人連續賣超",
+REASON = {"stop": "停損", "breakeven": "保本停損", "lock": "鎖利停損", "trail": "移動停利（跌破均線）", "inst": "法人連續賣超",
           "time": "時間停損", "hold": "持有期滿"}
 
 
@@ -92,13 +93,17 @@ class Engine:
             pos["days"] += 1
             low, op = b.get("low") or b["close"], b.get("open") or b["close"]
             if "stop" in self.exits and low <= pos["stop"]:
-                self._sell(day, code, min(op, pos["stop"]), "breakeven" if pos["stop"] >= pos["entry"] else "stop")
+                reason = "lock" if pos["stop"] > pos["entry"] else "breakeven" if pos["stop"] >= pos["entry"] else "stop"
+                self._sell(day, code, min(op, pos["stop"]), reason)
                 continue
             pos["last"] = b["close"]
             pos["peak"] = max(pos["peak"], b["close"])
             be = x.get("breakeven_after")
             if "stop" in self.exits and be is not None and pos["peak"] / pos["entry"] - 1 >= be:
                 pos["stop"] = max(pos["stop"], pos["entry"])  # 保本：之後最多回到成本出場
+            la, lg = x.get("lock_after"), x.get("lock_gain")
+            if "stop" in self.exits and la is not None and lg is not None and pos["peak"] / pos["entry"] - 1 >= la:
+                pos["stop"] = max(pos["stop"], round(pos["entry"] * (1 + lg), 2))  # 鎖利：大賺後至少保住 lock_gain
             if code in self.s["exit_orders"]:
                 continue
             f = feats.get(code) or {}

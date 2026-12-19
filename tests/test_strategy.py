@@ -158,6 +158,20 @@ def test_engine_breakeven_stop():
     assert t["exit"] == 100 and t["reason"] == "保本停損" and "A" not in eng.s["positions"]
 
 
+def test_engine_lock_profit_stop():
+    p = P()
+    eng = Engine(p)
+    eng.plan("d0", [{"code": "A", "name": "甲", "close": 100, "atr": 2}], 1)
+    eng.on_open("d1", {"A": {"open": 100}})
+    eng.on_close("d1", {"A": {"open": 100, "low": 99, "close": 149}}, {})
+    assert eng.s["positions"]["A"]["stop"] == 100  # +49%: only breakeven
+    eng.on_close("d2", {"A": {"open": 149, "low": 148, "close": 151}}, {})
+    assert eng.s["positions"]["A"]["stop"] == 120  # closed 50%+ above cost → stop locks in +20%
+    eng.on_close("d3", {"A": {"open": 125, "low": 118, "close": 119}}, {})
+    t = eng.s["trades"][0]
+    assert t["exit"] == 120 and t["reason"] == "鎖利停損" and "A" not in eng.s["positions"]
+
+
 def test_weak_market_blocks_new_entries():
     p = P()
     taiex = {f"2026-{m:02d}-{d:02d}": 100.0 for m in (7, 8, 9) for d in range(1, 29)}

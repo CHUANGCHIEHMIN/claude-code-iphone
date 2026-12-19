@@ -259,7 +259,7 @@ function renderPortfolio(pf) {
   const x = STRATEGY?.exit, pfp = STRATEGY?.portfolio;
   $("#portfolio").innerHTML = `
     <h2>模擬持股（${esc(pf.started || "")} 起，初始資金 ${(pf.capital / 1e4).toLocaleString("zh-TW")} 萬）</h2>
-    <p class="small muted">每天依「可進場」訊號（依綜合分數排序）在隔日開盤買進，並依停損（獲利後上移到成本）、法人連賣、時間停損自動出場。已扣手續費與證交稅。</p>
+    <p class="small muted">每天依「可進場」訊號（依綜合分數排序）在隔日開盤買進，並依停損（獲利後上移到成本，大賺後再上移鎖利）、法人連賣、時間停損自動出場。已扣手續費與證交稅。</p>
     ${portfolioBrief(pf).replace("<h2>模擬持股</h2>", "")}
     <h2>目前持股</h2>
     ${pos ? `<div class="table-wrap"><table><thead><tr><th class="sticky">股票</th><th class="r">股數</th><th>進場日</th><th class="r">成本</th><th class="r">收盤</th><th class="r">報酬</th><th class="r">停損</th><th class="r">持有日</th><th>狀態</th></tr></thead><tbody>${pos}</tbody></table></div>` : '<div class="card empty">目前沒有持股</div>'}
@@ -271,6 +271,7 @@ function renderPortfolio(pf) {
     ${x && pfp ? `<h2>規則</h2><div class="card small"><ul style="margin:0;padding-left:20px">
       <li>停損：進場價 − ${x.atr_mult}×ATR(${x.atr_n})，最多 −${(x.max_stop_pct * 100).toFixed(0)}%；盤中觸及即出場。</li>
       ${x.breakeven_after != null ? `<li>保本：收盤曾獲利 ${(x.breakeven_after * 100).toFixed(0)}% 以上後，停損上移到成本。</li>` : ""}
+      ${x.lock_after != null && x.lock_gain != null ? `<li>鎖利：收盤曾獲利 ${(x.lock_after * 100).toFixed(0)}% 以上後，停損上移到成本 +${(x.lock_gain * 100).toFixed(0)}%。</li>` : ""}
       ${x.trail_after != null ? `<li>移動停利：曾獲利 ${(x.trail_after * 100).toFixed(0)}% 以上後，收盤跌破 ${x.trail_ma} 日均線，隔日開盤出場。</li>` : ""}
       <li>法人轉賣：外資＋投信連 ${x.inst_sell_days} 日賣超，隔日開盤出場。</li>
       <li>時間停損：持有 ${x.time_stop_days} 日仍未獲利 ${(x.time_stop_min_gain * 100).toFixed(0)}%，隔日開盤出場。</li>
