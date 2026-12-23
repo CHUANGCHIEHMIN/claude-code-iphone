@@ -1,0 +1,32 @@
+[
+ {
+  "broker": "Goldman Sachs",
+  "rating": null,
+  "target_price": 7100.0,
+  "date": "2026-12-11",
+  "source": "CMoney投資網誌",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1lPNDdrcHNQNUdIRUpONGl3c0VTb2J0b0Vwd0U1MUQ1N2V2czhmRnBmdDlLVk9GbXBQSG1LMzdVMG93N2pTcEx1OGJGOW9vMTVlcWhDNWVNX0NhQVhIOWlvMENtTGhIUnBwb1lLOENSV2lHVUZESi1nbFlSX2lhMlZoMmk2eDJCNFNDQWVVTHA?oc=5",
+  "title": "【即時新聞】聯發科受惠ASIC放量營運看旺，高盛證券維持目標價7,100元！",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "Morgan Stanley",
+  "rating": "優於大盤",
+  "target_price": 6188.0,
+  "date": "2026-11-23",
+  "source": "CMoney投資網誌",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORERaNlJHM2hYcUI1aHY0Zjkwa090ZmNQMjJzMXhEYmxxZS14XzhJcThKdF9QVnlzeU9ySl9MeEliODQ0b0p2UHdSSk1DeWp3VHZ3eXVDQXZuUWx1QVpDU2JWaVR1UGNlUGE2S2d1WW1tSllrSmM3aWhLVUZ2Wk1xU19Sc3ZzRWoxRHMxcTlnUDk?oc=5",
+  "title": "【即時新聞】大摩看好聯發科贏得最新TPU專案，重申優於大盤與目標價6188元！",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "BofA",
+  "rating": null,
+  "target_price": 6200.0,
+  "date": "2026-10-16",
+  "source": "TechNews 科技新報",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORjJOc2tQdk1sbTdRZlp4a2Z4RzZKMWN2aDRSTG44a1lpLUdzdThLdzY4VTZvdkxpdF9GME13WGt4YVU1WmpRZDFiZFpjR2RaUm5aTDZqUmpKM0pzVWhZdE9aenpiX09MUS10Qm51WjhjSzFrYkxpQ012VG1oQVVmamlXVkRRbGJ1UVVEeWRmN2Q2Nlp3VFBJaVg0ZEVHaWxUc0lVcXZXcmthR3Voc0FZY1JWd3lvVlA3UlZ4LXg1TFVmaGlyTkE?oc=5",
+  "title": "ASIC 合作擴大及高階手機市占提升，美銀給聯發科目標價 6,200 元",
+  "via": "新聞標題"
+ }
+]
