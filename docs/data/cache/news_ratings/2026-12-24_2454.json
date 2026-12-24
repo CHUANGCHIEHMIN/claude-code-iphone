@@ -1,0 +1,32 @@
+[
+ {
+  "broker": "Goldman Sachs",
+  "rating": null,
+  "target_price": 7100.0,
+  "date": "2026-12-10",
+  "source": "TechNews 科技新報",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV2FxSGpqd3lzSUE0Q1VrTlNqbk1GaFNLY2E3MnJrSnBQZnE3aWhMcUpMaEExR0M4VTBEZGs2ek1rZEN5TkpDZ0NOd0tPbngta2lJYWZqNnEwSkdoUDZ6OVl5MkJfNERpM3kyTjVUUDBoMklVTU1xZFBGUlNsbFFoNjZuU0RramdWR3RHcmNlMmR6WXhVLWpRQmNUWUZhUkU2R1E4X0RKTzBmeHBT?oc=5",
+  "title": "聯發科搶攻 ASIC 市場利多受關注，高盛力挺目標價 7,100 元",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "Morgan Stanley",
+  "rating": null,
+  "target_price": 6188.0,
+  "date": "2026-11-23",
+  "source": "非凡新聞台",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82TFpFMEVHeXlTeVlLOTdtOHJtZjA3dGI1RTFFVEtCNjdnS2UwYUhQd19xb3VKdHRCY3lxdzc0WUxHT05FUzdhVEc3Vll5NnVoX04xVU9Eb1BHcDJSVGNn?oc=5",
+  "title": "熱門股／聯發科強攻漲停！大摩看好再奪TPU新訂單、重申目標價6188元",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "BofA",
+  "rating": null,
+  "target_price": 6200.0,
+  "date": "2026-10-16",
+  "source": "TechNews 科技新報",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORjJOc2tQdk1sbTdRZlp4a2Z4RzZKMWN2aDRSTG44a1lpLUdzdThLdzY4VTZvdkxpdF9GME13WGt4YVU1WmpRZDFiZFpjR2RaUm5aTDZqUmpKM0pzVWhZdE9aenpiX09MUS10Qm51WjhjSzFrYkxpQ012VG1oQVVmamlXVkRRbGJ1UVVEeWRmN2Q2Nlp3VFBJaVg0ZEVHaWxUc0lVcXZXcmthR3Voc0FZY1JWd3lvVlA3UlZ4LXg1TFVmaGlyTkE?oc=5",
+  "title": "ASIC 合作擴大及高階手機市占提升，美銀給聯發科目標價 6,200 元",
+  "via": "新聞標題"
+ }
+]
