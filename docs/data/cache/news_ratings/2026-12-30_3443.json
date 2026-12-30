@@ -1,0 +1,22 @@
+[
+ {
+  "broker": "Goldman Sachs",
+  "rating": "買進",
+  "target_price": 8550.0,
+  "date": "2026-12-08",
+  "source": "TechNews 科技新報",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nQVhKakp2aTgtdmVrdXA4bTNiUlVMM0pLbUlWVE9pNkZFeGdXWks2ckc1enA1c0NIX0t2dHFyT1JUWFBnM0szTFc4TDZKMzFodFZKcnBsb25UbHlIR2hQTTd2TQ?oc=5",
+  "title": "看好先進製程放量！高盛維持創意買進，目標價上調至 8,550 元",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "Morgan Stanley",
+  "rating": null,
+  "target_price": 8600.0,
+  "date": "2026-11-03",
+  "source": "TechNews 科技新報",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdFlaakpEOF8teTBXM3AyaHJkb0g0NjVQUkt4bmY5N1A0bnhZcFhhb3h0WWFyQ2ViSTVGd0FrVDlVQUhpdHpJRWstRkRpZVJDWmVwcEwzeDhRYncxTzQ2MC1UNkVDcDZyb1ZQRXdqNGQ2RjhvVms3YXN3TnVMdEc5R0ZJeEVxdTVrbXFJ?oc=5",
+  "title": "Google、微軟訂單齊發！大摩看好創意 CPU 成長動能，目標價喊上 8,600 元",
+  "via": "新聞標題"
+ }
+]

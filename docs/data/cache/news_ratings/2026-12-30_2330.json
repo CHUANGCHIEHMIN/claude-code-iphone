@@ -1,0 +1,42 @@
+[
+ {
+  "broker": "Morgan Stanley",
+  "rating": "喊買",
+  "target_price": null,
+  "date": "2026-12-30",
+  "source": "Yahoo股市",
+  "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRGF5S0RKLUM3SkZDUUl5aHFyM3dQbndBMncwMDlpQXZxN25kWkRWaFZDb1cyZXBZeDNjOG0zX1dqODdQay1oTFBsM1lIYTdVdHRiUlY5R2Z2NFRyODUwbkFyZ0pudHA3RTBndE1RQm1aeGxaTkRpN0FReGpnb3pKa0Jsa1Y4Zm5IZmhKeTFpLTN3dDdmbndhX2RfOW9WV0U2RWFpdjFQYng1OWgxR3lONV8xclJ6eElsbmxOdjV5Y3ExN2NEdldpZ3FndXhTTnhoQjN1bHBHZkxSanpQRm1QOWxYUGxDY3RrXzZNb3lBeENnQU5lZkdvVjhYRUs1bHVmd3doTEZDSnRTNUd6eTdjUmFTVjF6ZXdkclgtSDd0R2FPQWJQM1JyMw?oc=5",
+  "title": "有望漲價5～10%！ 大摩喊買台積電 樂觀上看3720元",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "Goldman Sachs",
+  "rating": null,
+  "target_price": 5000.0,
+  "date": "2026-12-17",
+  "source": "工商時報",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45TkE2MFlUV2lqcTd0cnhyS2x2TmxfRWNqdzRZaENMdE9vQ2tYTVJvV0JYZmZoWFpjZlJkVW5yczhNanMtaEtnbGRqVkZxLUFhRzdQV0Z3U1JuMmhzbExj?oc=5",
+  "title": "真雪中送炭！台積電目標價 高盛喊上5,000元",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "J.P. Morgan",
+  "rating": null,
+  "target_price": 3300.0,
+  "date": "2026-12-17",
+  "source": "BigGo 財經",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hRG1ENzRETVRVampvclllRng2djFLU0ZSUUhid1ZncFE4UTh5aDJ5dkdfN1ZHOTJPcHlOSC13WE41WEh3cnpidlhQaWpZM1V4dU81ZFMzbWlVYXhyZS1na3lPTHpSTVZXR1NuTEtBS1lBRmhvazBod2tR?oc=5",
+  "title": "摩根大通看台積電：CoWoS產能擴至2028年，目標價3,300元",
+  "via": "新聞標題"
+ },
+ {
+  "broker": "BofA",
+  "rating": null,
+  "target_price": 3260.0,
+  "date": "2026-12-02",
+  "source": "經濟日報",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QXy1odnJDWlBGYktYd2hiOTNQSVp0eTdmeUl0ZXp0LXVRbXY1clJBMnlINGQtc3RjaUZwM2xNT0pDV0gzTzdZNGN3YklyU2dlR3p3M3M5blpyQdIBX0FVX3lxTFBWdXFuZG1McmxhUUhaYjk4RW4xSGN4ZHp0Z3NySkVQR0dyQUtBMDBtNjlCWVFxOFo0cUJPa0NPS1B0QTNQZnpIdmRLSDA1dF9pencwRWhnbFJPZlZpelJr?oc=5",
+  "title": "台積電搶攻 CPO 市場 美銀看好三大優勢、維持目標價3,260元",
+  "via": "新聞標題"
+ }
+]
